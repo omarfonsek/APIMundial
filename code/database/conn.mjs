@@ -1,3 +1,4 @@
+(await import("node:dns/promises")).setServers(["1.1.1.1", "8.8.8.8"]);
 import { MongoClient } from "mongodb";
 const connectionString = process.env.ATLAS_URI || "";
 const client = new MongoClient(connectionString);
